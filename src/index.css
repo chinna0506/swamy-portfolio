@@ -484,6 +484,31 @@ section {
   }
 }
 
+.skill-card {
+  padding: 15px;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.skill-card h4 {
+  margin-bottom: 8px;
+}
+
+.skill-rating {
+  color: gold;
+  font-size: 18px;
+}
+
+.rating-text {
+  color: #ccc;
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+
 
 
 
